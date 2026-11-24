@@ -2,7 +2,7 @@
 
 Personal portfolio of a Software Engineering student focused on front-end development. It is a single-page site with a bilingual interface (Portuguese and English), light and dark themes, a project gallery and a working contact form.
 
-**Live site:** https://vitoriacdev.github.io
+**Live site:** (https://vitoriacdev.github.io/portfoliovitoriacdev/)
 
 ## Features
 

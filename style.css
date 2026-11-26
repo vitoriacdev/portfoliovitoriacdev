@@ -1,15 +1,16 @@
-/*  CORES (tema claro e escuro)  */
 :root {
-  --bg: #f0f9ff;
-  --bg2: #e0f2fe;
+  --bg: #fbf8fd;
+  --bg2: #f1e8fa;
   --card: #fff;
-  --text: #0b1120;
-  --muted: #456a82;
-  --pri: #0891b2;
-  --pri2: #22d3ee;
+  --text: #24152d;
+  --muted: #6d5b78;
+  --pri: #4a0d67;
+  --pri2: #8332ac;
+  --accent: #07beb8;
+  --accent2: #73eedc;
   --on: #fff;
-  --line: #bae6fd;
-  --shadow: 0 8px 24px rgba(8, 145, 178, 0.15);
+  --line: #e5d9ec;
+  --shadow: 0 8px 24px rgba(74, 13, 103, 0.16);
   color-scheme: light;
   box-sizing: border-box;
   padding-top: env(safe-area-inset-top, 0px);
@@ -18,30 +19,34 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0b1120;
-    --bg2: #111a2e;
-    --card: #131d33;
-    --text: #e0f2fe;
-    --muted: #8fb3cc;
-    --pri: #06b6d4;
-    --pri2: #67e8f9;
-    --on: #0b1120;
-    --line: #1e3350;
+    --bg: #160e1c;
+    --bg2: #21142b;
+    --card: #2b1b38;
+    --text: #f7effc;
+    --muted: #c9b8d7;
+    --pri: #8332ac;
+    --pri2: #caa8f5;
+    --accent: #07beb8;
+    --accent2: #73eedc;
+    --on: #fff;
+    --line: #4b3857;
     --shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
     color-scheme: dark;
   }
 }
 
 :root[data-theme="dark"] {
-  --bg: #0b1120;
-  --bg2: #111a2e;
-  --card: #131d33;
-  --text: #e0f2fe;
-  --muted: #8fb3cc;
-  --pri: #06b6d4;
-  --pri2: #67e8f9;
-  --on: #0b1120;
-  --line: #1e3350;
+  --bg: #160e1c;
+  --bg2: #21142b;
+  --card: #2b1b38;
+  --text: #f7effc;
+  --muted: #c9b8d7;
+  --pri: #8332ac;
+  --pri2: #caa8f5;
+  --accent: #07beb8;
+  --accent2: #73eedc;
+  --on: #fff;
+  --line: #4b3857;
   --shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
   color-scheme: dark;
 }
@@ -192,7 +197,7 @@ h2::after {
   width: 56px;
   height: 4px;
   border-radius: 4px;
-  background: linear-gradient(90deg, var(--pri), var(--pri2));
+  background: linear-gradient(90deg, var(--pri), var(--accent));
   margin: 10px auto 0;
 }
 
@@ -267,7 +272,7 @@ h2::after {
 }
 
 #home h1 span {
-  background: linear-gradient(90deg, var(--pri), var(--pri2));
+  background: linear-gradient(90deg, var(--pri), var(--pri2), var(--accent));
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -307,7 +312,7 @@ h2::after {
   border-radius: 50%;
   border: 5px solid var(--pri);
   box-shadow: var(--shadow);
-  background: linear-gradient(135deg, var(--bg2), var(--pri2));
+  background: linear-gradient(135deg, var(--bg2), var(--accent2));
   display: grid;
   place-items: center;
   color: #fff;
@@ -373,7 +378,7 @@ h2::after {
 }
 
 .mi:hover {
-  border-color: var(--pri);
+  border-color: var(--accent);
   transform: translateY(-4px);
 }
 
@@ -425,7 +430,7 @@ h2::after {
   justify-content: center;
   align-items: center;
   gap: 10px;
-  background: rgba(11, 17, 32, 0.5);
+  background: rgba(22, 14, 28, 0.5);
   transition: 0.3s;
 }
 
@@ -459,7 +464,7 @@ h2::after {
 
 .pj:hover .ov,
 .pj:focus-within .ov {
-  background: rgba(11, 17, 32, 0.15);
+  background: rgba(22, 14, 28, 0.15);
 }
 
 .pj .ico {
@@ -487,7 +492,7 @@ h2::after {
 .pj .img,
 .gi .img,
 .big {
-  background: linear-gradient(135deg, #223a5e, #162a47);
+  background: linear-gradient(135deg, #4a0d67, #8332ac 55%, #07beb8);
   background-size: cover;
   background-position: center;
   position: relative;
@@ -498,7 +503,7 @@ h2::after {
   gap: 8px;
   padding: 6px 12px;
   border-radius: 999px;
-  background: rgba(11, 17, 32, 0.55);
+  background: rgba(22, 14, 28, 0.55);
   backdrop-filter: blur(4px);
 }
 
@@ -506,8 +511,8 @@ h2::after {
   width: 20px;
   height: 20px;
   display: block;
-  color: #9db8dc;
-  filter: grayscale(1) sepia(1) hue-rotate(170deg) saturate(2.2);
+  color: var(--accent2);
+  filter: none;
   opacity: 0.7;
 }
 

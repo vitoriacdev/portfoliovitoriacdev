@@ -1,70 +1,73 @@
-# Vitória Cavallaro | Portfolio
+# Vitória Cavallaro | Portfólio
 
-Personal portfolio of a Software Engineering student focused on front-end development. It is a single-page site with a bilingual interface (Portuguese and English), light and dark themes, a project gallery and a working contact form.
+[Português](README.md) | [English](README.en.md)
 
-**Live site:** (https://vitoriacdev.github.io/portfoliovitoriacdev/)
+Portfólio pessoal de uma estudante de Engenharia de Software com foco em desenvolvimento front-end. É um site de página única com interface bilíngue (português e inglês), temas claro e escuro, galeria de projetos e formulário de contato funcional.
 
-## Features
+**Site no ar:** (https://vitoriacdev.github.io/portfoliovitoriacdev/)
 
-- **Bilingual:** switch between Portuguese (PT) and English (EN) without reloading the page
-- **Light and dark themes:** toggled with the `<>` button in the header
-- **Responsive:** works on desktop, tablet and mobile
-- **Project gallery:** featured projects on the home page, a full projects page and a detail page for each project (title, description, links, challenges and technical decisions)
-- **Hover effects:** project cards expand on hover to reveal quick actions
-- **Technologies marquee:** an infinite, auto-scrolling strip of the tools I use
-- **Contact form:** messages are delivered to my email through [Formspree](https://formspree.io)
-- **Privacy policy page**
-- **Accessible basics:** semantic HTML, keyboard focus styles and reduced-motion support
+## Funcionalidades
 
-## Built with
+- **Bilíngue:** alterne entre português (PT) e inglês (EN) sem recarregar a página
+- **Temas claro e escuro:** alternados pelo botão `<>` no cabeçalho
+- **Responsivo:** funciona em computadores, tablets e celulares
+- **Galeria de projetos:** projetos em destaque na página inicial, uma página com todos os projetos e uma página de detalhes para cada projeto (título, descrição, links, desafios e decisões técnicas)
+- **Efeitos ao passar o cursor:** os cartões de projeto se expandem ao passar o cursor para revelar ações rápidas
+- **Faixa de tecnologias:** faixa infinita com rolagem automática das ferramentas que uso
+- **Formulário de contato:** as mensagens são enviadas para meu e-mail pelo [Formspree](https://formspree.io)
+- **Página de política de privacidade**
+- **Noções básicas de acessibilidade:** HTML semântico, estilos de foco para teclado e suporte à preferência por movimento reduzido
 
-| Technology | Use |
+## Desenvolvido com
+
+| Tecnologia | Uso |
 | --- | --- |
-| HTML5 | Structure and content |
-| CSS3 | Layout, theming (CSS variables), animations and responsiveness |
-| JavaScript (vanilla) | Translations, project rendering, navigation between pages, theme toggle and form submission |
-| Formspree | Contact form backend |
-| GitHub Pages | Hosting |
+| HTML5 | Estrutura e conteúdo |
+| CSS3 | Layout, temas (variáveis CSS), animações e responsividade |
+| JavaScript (puro) | Traduções, renderização de projetos, navegação entre páginas, alternância de tema e envio do formulário |
+| Formspree | Backend do formulário de contato |
+| GitHub Pages | Hospedagem |
 
-No frameworks or build tools: just plain HTML, CSS and JavaScript.
+Sem frameworks ou ferramentas de build: apenas HTML, CSS e JavaScript puros.
 
-## Project structure
+## Estrutura do projeto
 
 ```
 .
-├── index.html        # Page structure
-├── style.css         # Styles, themes and responsive rules
-├── script.js         # Texts (PT/EN), projects list and site logic
+├── index.html        # Estrutura da página
+├── style.css         # Estilos, temas e regras responsivas
+├── script.js         # Textos (PT/EN), lista de projetos e lógica do site
 ├── README.md
+├── README.en.md
 └── assets/
-    └── images/       # Profile photo and project screenshots
+    └── images/       # Foto de perfil e capturas de tela dos projetos
 ```
 
-## Running locally
+## Executar localmente
 
-1. Clone the repository:
+1. Clone o repositório:
 
    ```bash
-   git clone https://github.com/vitoriacdev/vitoriacdev.github.io.git
+   git clone https://github.com/vitoriacdev/portfoliovitoriacdev.git
    ```
 
-2. Open the folder and double-click `index.html`, or use the **Live Server** extension in VS Code ("Go Live").
+2. Abra a pasta e clique duas vezes em `index.html`, ou use a extensão **Live Server** do VS Code ("Go Live").
 
-No installation is needed.
+Não é necessário instalar nada.
 
-## Customizing
+## Personalização
 
-- **Texts (PT/EN):** edit the `T` object at the top of `script.js`
-- **Projects:** edit the `PR` list in `script.js`. Each project accepts a name, year, type, description, technologies, photo, GitHub link, live link, challenges and technical decisions
-- **Colors:** change the CSS variables in the `:root` blocks at the top of `style.css`
-- **Contact form:** replace the Formspree URL in the form section of `script.js` with your own endpoint
+- **Textos (PT/EN):** edite o objeto `T` no início de `script.js`
+- **Projetos:** edite a lista `PR` em `script.js`. Cada projeto aceita nome, ano, tipo, descrição, tecnologias, foto, link do GitHub, link do site, desafios e decisões técnicas
+- **Cores:** altere as variáveis CSS nos blocos `:root` no início de `style.css`
+- **Formulário de contato:** substitua a URL do Formspree na seção do formulário em `script.js` pelo seu próprio endpoint
 
-## Contact
+## Contato
 
-- **Email:** contatovitoriacavallro@gmail.com
+- **E-mail:** contatovitoriacavallro@gmail.com
 - **LinkedIn:** [linkedin.com/in/thamillycavallar0](https://linkedin.com/in/thamillycavallar0/)
 - **GitHub:** [@vitoriacdev](https://github.com/vitoriacdev)
 
-## License
+## Licença
 
-© 2026 Vitória Cavallaro. All rights reserved.
+© 2026 Vitória Cavallaro. Todos os direitos reservados.

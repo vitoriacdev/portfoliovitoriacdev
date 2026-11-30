@@ -1,16 +1,18 @@
+/*  CORES (tema claro e escuro)  */
 :root {
-  --bg: #fbf8fd;
-  --bg2: #f1e8fa;
-  --card: #fff;
-  --text: #24152d;
-  --muted: #6d5b78;
-  --pri: #4a0d67;
-  --pri2: #8332ac;
-  --accent: #07beb8;
-  --accent2: #73eedc;
-  --on: #fff;
-  --line: #e5d9ec;
-  --shadow: 0 8px 24px rgba(74, 13, 103, 0.16);
+  --bg: #f4efe2;
+  --bg2: #e9e2cf;
+  --card: #fbf8f0;
+  --text: #1b2540;
+  --muted: #4f7399;
+  --pri: #1b2540;
+  --pri2: #4f7399;
+  --link: #4f7399;
+  --accent: #6f95b8;
+  --accent2: #c9bea3;
+  --on: #f4efe2;
+  --line: #c9bea3;
+  --shadow: 0 8px 24px rgba(27, 37, 64, 0.16);
   color-scheme: light;
   box-sizing: border-box;
   padding-top: env(safe-area-inset-top, 0px);
@@ -19,34 +21,36 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #160e1c;
-    --bg2: #21142b;
-    --card: #2b1b38;
-    --text: #f7effc;
-    --muted: #c9b8d7;
-    --pri: #8332ac;
-    --pri2: #caa8f5;
-    --accent: #07beb8;
-    --accent2: #73eedc;
-    --on: #fff;
-    --line: #4b3857;
+    --bg: #1b2540;
+    --bg2: #232f4d;
+    --card: #2b3956;
+    --text: #f4efe2;
+    --muted: #c9bea3;
+    --pri: #4f7399;
+    --pri2: #6f95b8;
+    --link: #6f95b8;
+    --accent: #e9e2cf;
+    --accent2: #c9bea3;
+    --on: #f4efe2;
+    --line: #4f7399;
     --shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
     color-scheme: dark;
   }
 }
 
 :root[data-theme="dark"] {
-  --bg: #160e1c;
-  --bg2: #21142b;
-  --card: #2b1b38;
-  --text: #f7effc;
-  --muted: #c9b8d7;
-  --pri: #8332ac;
-  --pri2: #caa8f5;
-  --accent: #07beb8;
-  --accent2: #73eedc;
-  --on: #fff;
-  --line: #4b3857;
+  --bg: #1b2540;
+  --bg2: #232f4d;
+  --card: #2b3956;
+  --text: #f4efe2;
+  --muted: #c9bea3;
+  --pri: #4f7399;
+  --pri2: #6f95b8;
+  --link: #6f95b8;
+  --accent: #e9e2cf;
+  --accent2: #c9bea3;
+  --on: #f4efe2;
+  --line: #4f7399;
   --shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
   color-scheme: dark;
 }
@@ -108,7 +112,7 @@ header {
 }
 
 .logo .br {
-  color: var(--pri);
+  color: var(--link);
 }
 
 .logo:hover {
@@ -133,7 +137,7 @@ nav a {
 nav a:hover,
 nav a.on {
   background: var(--bg2);
-  color: var(--pri);
+  color: var(--link);
 }
 
 .tools {
@@ -168,7 +172,7 @@ nav a.on {
 .icon {
   font-family: Consolas, "Courier New", monospace;
   font-weight: 800;
-  color: var(--pri);
+  color: var(--link);
   border: 1px solid var(--line);
   background: var(--card);
   width: 36px;
@@ -225,7 +229,7 @@ h2::after {
 
 .btn.out {
   background: none;
-  color: var(--pri);
+  color: var(--link);
 }
 
 .btn.out:hover {
@@ -241,7 +245,7 @@ h2::after {
   display: inline-block;
   font-size: 0.75rem;
   background: var(--bg2);
-  color: var(--pri);
+  color: var(--link);
   padding: 3px 10px;
   border-radius: 999px;
   font-weight: 700;
@@ -261,7 +265,7 @@ h2::after {
 }
 
 #home .hi {
-  color: var(--pri);
+  color: var(--link);
   font-weight: 700;
 }
 
@@ -430,7 +434,7 @@ h2::after {
   justify-content: center;
   align-items: center;
   gap: 10px;
-  background: rgba(22, 14, 28, 0.5);
+  background: rgba(27, 37, 64, 0.5);
   transition: 0.3s;
 }
 
@@ -464,7 +468,7 @@ h2::after {
 
 .pj:hover .ov,
 .pj:focus-within .ov {
-  background: rgba(22, 14, 28, 0.15);
+  background: rgba(27, 37, 64, 0.15);
 }
 
 .pj .ico {
@@ -481,10 +485,10 @@ h2::after {
 }
 
 .seemore a {
-  color: var(--pri);
+  color: var(--link);
   font-weight: 700;
   font-size: 1.05rem;
-  border-bottom: 2px solid var(--pri);
+  border-bottom: 2px solid var(--link);
   padding-bottom: 2px;
 }
 
@@ -492,7 +496,7 @@ h2::after {
 .pj .img,
 .gi .img,
 .big {
-  background: linear-gradient(135deg, #4a0d67, #8332ac 55%, #07beb8);
+  background: linear-gradient(135deg, #1b2540, #4f7399 55%, #6f95b8);
   background-size: cover;
   background-position: center;
   position: relative;
@@ -503,7 +507,7 @@ h2::after {
   gap: 8px;
   padding: 6px 12px;
   border-radius: 999px;
-  background: rgba(22, 14, 28, 0.55);
+  background: rgba(27, 37, 64, 0.55);
   backdrop-filter: blur(4px);
 }
 
@@ -511,7 +515,7 @@ h2::after {
   width: 20px;
   height: 20px;
   display: block;
-  color: var(--accent2);
+  color: var(--on);
   filter: none;
   opacity: 0.7;
 }
@@ -644,7 +648,7 @@ body.pv #privacy {
 }
 
 .gi:hover .ar {
-  color: var(--pri);
+  color: var(--link);
 }
 
 .gi .ico,
@@ -658,7 +662,7 @@ body.pv #privacy {
 .back {
   display: inline-block;
   margin-bottom: 18px;
-  color: var(--pri);
+  color: var(--link);
   font-weight: 700;
 }
 
@@ -826,7 +830,7 @@ textarea:focus {
 }
 
 #ok {
-  color: var(--pri);
+  color: var(--link);
   font-weight: 700;
   min-height: 1.4em;
 }
@@ -856,7 +860,7 @@ textarea:focus {
 .links svg {
   width: 26px;
   height: 26px;
-  color: var(--pri);
+  color: var(--link);
   flex: none;
 }
 
@@ -869,7 +873,7 @@ textarea:focus {
 footer {
   background: var(--bg2);
   padding: 46px 20px 36px;
-  color: var(--pri);
+  color: var(--link);
   font-size: 0.95rem;
 }
 
@@ -893,7 +897,7 @@ footer {
 }
 
 .foot a {
-  color: var(--pri);
+  color: var(--link);
   padding: 0;
   border-radius: 0;
   font-size: inherit;
